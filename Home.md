@@ -1,1 +1,1 @@
-Welcome to the CommandFramework wiki!
+[Documentation](https://github.com/BorysLevytskyi/CommandFramework/wiki/Documentation)
